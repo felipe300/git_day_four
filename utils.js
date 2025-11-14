@@ -12,3 +12,8 @@ function funcionB() {
 function funcionE() {
   return "Versión E";
 }
+
+// Modificación de F
+function funcionF() {
+  return "Versión F";
+}
