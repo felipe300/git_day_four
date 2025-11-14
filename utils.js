@@ -8,7 +8,7 @@ function funcionB() {
   return "Versión B";
 }
 
-// Modificación de C
-function funcionC() {
-  return "Versión C";
+// Modificación de D
+function funcionD() {
+  return "Versión D";
 }
